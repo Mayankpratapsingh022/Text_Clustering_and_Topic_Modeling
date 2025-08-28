@@ -14,8 +14,9 @@ This report presents a comprehensive analysis of Reddit discussions from the "GP
 - **Post:** "GPT-5 AMA with OpenAI's Sam Altman and some of the..."
 - **URL:** [Reddit Discussion Link](https://www.reddit.com/r/ChatGPT/comments/1mkae1l/)
     
-    ![Screenshot 2025-08-28 at 3.09.47 PM.png](attachment:61465800-0afe-4afc-bad8-fac3033a3199:Screenshot_2025-08-28_at_3.09.47_PM.png)
-    
+  
+    <img width="1334" height="1031" alt="Screenshot 2025-08-28 at 3 43 51 PM" src="https://github.com/user-attachments/assets/770d6bbf-fd28-460d-904b-ac18c66123c3" />
+
 
 ### 1.2 Collection Methodology
 
@@ -83,7 +84,7 @@ Reddit API (PRAW) Configuration:
 | all-mpnet-base-v2 | 768 | Sentence-Transformers | Enhanced |
 | Qwen3-Embedding-0.6B | 1024 | Qwen | Final Choice |
 
-![EMBEDDING.png](attachment:6437c7d8-5c5a-46c0-94ef-bd3b92606ad4:EMBEDDING.png)
+<img width="1989" height="1490" alt="EMBEDDING" src="https://github.com/user-attachments/assets/1927bbe0-6ee0-4e78-95ca-47e1389823f2" />
 
 *[Figure 1: Comparative Visualization of Six Clustering Combinations on GPT-5 Reddit Discussion Data]*
 
@@ -119,7 +120,8 @@ Reddit API (PRAW) Configuration:
 | UMAP+DBSCAN | 12 | 13 | 0.208 | 79.87 |
 | **UMAP+HDBSCAN** | **26** | **115** | **0.579** | **418.08** |
 
-![download (1).png](attachment:7745ceea-49ce-4cda-917f-55f6778d02fe:download_(1).png)
+
+<img width="1589" height="1190" alt="download (1)" src="https://github.com/user-attachments/assets/6ffa49b5-f963-41fd-b70e-5458d1700651" />
 
 [Figure 2: Comprehensive Performance Metrics Comparison Across All Clustering Combinations]
 
@@ -149,8 +151,9 @@ Clustering: HDBSCAN (min_cluster_size=5)
 Vectorizer: CountVectorizer with TF-IDF
 
 ```
+<img width="1200" height="750" alt="newplot (1)" src="https://github.com/user-attachments/assets/ad430329-6ae8-4391-9951-bea567836e95" />
 
-![newplot (1).png](attachment:2d5273b5-fa99-4695-9301-f130861bb8c3:newplot_(1).png)
+
 
 [This scatter plot visualizes the 474 Reddit comments from the GPT-5 AMA discussion in a two-dimensional UMAP-reduced embedding space, with documents colored by their assigned topic clusters from the BERTopic model.]
 
@@ -196,7 +199,8 @@ Vectorizer: CountVectorizer with TF-IDF
 | 0 | **Emotional Attachment and User Preferences** | Excellent |
 | 1 | **Feedback on OpenAI's GPT models** | Excellent |
 
-![Hierarchy Dendrogram.png](attachment:e458da1c-3f8c-4fef-85f2-19f8e68f3086:Hierarchy_Dendrogram.png)
+
+<img width="1000" height="545" alt="Hierarchy Dendrogram" src="https://github.com/user-attachments/assets/c933abae-dc3a-4b73-883e-968f0dc13e79" />
 
 *[Topic Hierarchy Dendrogram]*
 
@@ -388,7 +392,7 @@ The combination of UMAP+HDBSCAN for clustering and OpenAI API for topic labeling
 
 - Github: https://github.com/Mayankpratapsingh022/Text_Clustering_and_Topic_Modeling
 - Jupyter Notebook: https://colab.research.google.com/drive/1ymqt6nMUcT-ZfF9zu_uNDe_pyYOYt9dZ?usp=sharing
-- Data Files: `reddit.json` on github
+
 
 ### Appendix B: Raw Data Statistics
 
